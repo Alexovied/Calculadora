@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora Espacial</title>
+  <link rel="stylesheet" href="./styles/styles.css">
+</head>
+<body>
+
+  <div class="fondo">
+
+    
+    <div class="cohete">
+      <img src="./resources/foto-cohete.png" alt="Cohete flotante">
+    </div>
+
+ 
+    <div class="calculadora">
+      <input type="text" id="pantalla" readonly>
+
+      <div class="botones">
+        
+        <button onclick="agregar('7')">7</button>
+        <button onclick="agregar('8')">8</button>
+        <button onclick="agregar('9')">9</button>
+        <button onclick="agregar('/')">÷</button>
+        <button onclick="agregar('4')">4</button>
+        <button onclick="agregar('5')">5</button>
+        <button onclick="agregar('6')">6</button>
+        <button onclick="agregar('*')">×</button>
+        <button onclick="agregar('1')">1</button>
+        <button onclick="agregar('2')">2</button>
+        <button onclick="agregar('3')">3</button>
+        <button onclick="agregar('-')">−</button>
+        <button onclick="agregar('0')">0</button>
+        <button onclick="agregar('.')">.</button>
+        <button onclick="calcular()">=</button>
+        <button onclick="agregar('+')">+</button>
+        <button onclick="borrarTodo()" style="grid-column: span 4; background-color: #ff4d4d; color: white;">C</button>
+      </div>
+    </div>
+
+  </div>
+
+ <script src="./javascript/scripts.js"></script>
+
+  
+
+</body>
+</html>
